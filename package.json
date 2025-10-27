@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "immutable": "^5.1.4",
+    "lodash": "^4.17.21",
+    "lodash-es": "^4.17.21",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.20",
+    "@types/lodash-es": "^4.17.12"
+  },
+  "name": "assignment-4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
